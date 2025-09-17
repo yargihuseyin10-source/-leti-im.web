@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yargı İletişim | Teknoloji Dünyası</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<script defer src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">Yargı İletişim</div>
+  <div class="top-controls">
+    <div class="arama-kutusu">
+      <input type="text" class="arama-yazi" placeholder="Arayacağınız kelime">
+      <button class="arama-buton"><i class="fas fa-search"></i></button>
+    </div>
+    <select id="dil-sec">
+      <option value="tr">TR</option>
+      <option value="en">EN</option>
+    </select>
+  </div>
+  <nav class="nav-desktop">
+    <ul class="nav-links">
+      <li><a href="#home">Ana Sayfa</a></li>
+      <li><a href="#products">Ürünler</a></li>
+      <li><a href="#about">Hakkımızda</a></li>
+      <li><a href="#articles">Makale</a></li>
+      <li><a href="#contact">İletişim</a></li>
+    </ul>
+  </nav>
+  <button class="hamburger" aria-label="Menü" aria-expanded="false">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+</header>
+
+<section id="home" class="hero">
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+  </video>
+  <div class="bg-overlay"></div>
+  <div class="hero-content">
+    <h1>🚀 Teknolojiyle Tanışın</h1>
+    <p data-text-tr="En güncel cihazları keşfedin ve teknoloji dünyasında öncü bir deneyim yaşayın."
+       data-text-en="Discover the latest devices and enjoy a leading experience in the world of technology."></p>
+    <a href="#products" class="btn">Keşfet</a>
+  </div>
+</section>
+
+<section id="products" class="products">
+  <h2>Ürünler</h2>
+  <div class="cards">
+    <article class="card" data-text-tr="Yeni nesil telefonlar." data-text-en="Latest generation phones.">
+      <i class="fas fa-mobile-alt icon"></i><h3>Akıllı Telefonlar</h3>
+      <p>Güçlü performanslı telefonlar.</p>
+      <button class="devam-btn">Devamını Oku</button>
+      <button class="cart-btn">Sepete Ekle</button>
+    </article>
+    <article class="card" data-text-tr="Şık tabletler." data-text-en="Stylish tablets.">
+      <i class="fas fa-tablet-alt icon"></i><h3>Tabletler</h3>
+      <p>Hafif ve taşınabilir tabletler.</p>
+      <button class="devam-btn">Devamını Oku</button>
+      <button class="cart-btn">Sepete Ekle</button>
+    </article>
+    <article class="card" data-text-tr="Güçlü laptoplar." data-text-en="Powerful laptops.">
+      <i class="fas fa-laptop icon"></i><h3>Dizüstü Bilgisayarlar</h3>
+      <p>Oyun ve iş için uygun.</p>
+      <button class="devam-btn">Devamını Oku</button>
+      <button class="cart-btn">Sepete Ekle</button>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>İletişim</h2>
+  <form>
+    <input type="text" placeholder="Adınız" required>
+    <input type="email" placeholder="E-posta" required>
+    <textarea placeholder="Mesajınız" required></textarea>
+    <button type="submit">Gönder</button>
+  </form>
+  <div class="socials">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+  </div>
+  <div id="map" style="width:100%;height:300px;">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.5502305327293!2d32.47474751506366!3d37.872868679727526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d347a0d3b98e73%3A0x6f1a64cbd6eaf0e0!2sTepekent%2C%20Sel%C3%A7uklu%2C%20Konya%2C%20Turkey!5e0!3m2!1sen!2str!4v1694770000000!5m2!1sen!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer>
+<p>© 2025 Yargı İletişim</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/905xxxxxxxxx" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a class="phone-float" href="tel:+905xxxxxxxxx"><i class="fas fa-phone"></i></a>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <span id="popup-close">&times;</span>
+    <p id="popup-text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
